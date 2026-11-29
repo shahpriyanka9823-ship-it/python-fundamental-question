@@ -47,7 +47,7 @@
 #     print('better')
 
 
-# 3. Build an age-based eligibility checker.
+
 
 
 # ### 3 Mini Projects
@@ -317,7 +317,6 @@ else:
 # even = 0
 
 # numbers = []
-
 # for i in range(10):
 #     num = int(input("Enter a number: "))
 

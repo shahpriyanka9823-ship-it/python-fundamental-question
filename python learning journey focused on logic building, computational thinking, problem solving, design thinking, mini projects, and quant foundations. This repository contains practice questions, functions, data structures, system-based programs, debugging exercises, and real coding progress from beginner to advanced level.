@@ -300,4 +300,130 @@ else:
 
 
 
+# Q1 — Smart Number Analyzer
+# Take 10 numbers and:
+# Count positive numbers
+# Count negative numbers
+# Count even numbers
+# Find largest number
+# Find smallest number
+# Example Output
+# Positive Numbers = 4Negative Numbers = 3Even Numbers = 5Largest Number = 90Smallest Number = -12
+
+
+# sum=0
+# positive = 0
+# negative = 0
+# even = 0
+
+# numbers = []
+
+# for i in range(10):
+#     num = int(input("Enter a number: "))
+
+#     numbers.append(num)
+
+#     if num > 0:
+#         positive += 1
+
+#     elif num < 0:
+#         negative += 1
+
+#     if num % 2 == 0:
+#         even += 1
+
+# largest = max(numbers)
+# smallest = min(numbers)
+# sum+=num
+# print("Positive Numbers =", positive)
+# print("Negative Numbers =", negative)
+# print("Even Numbers =", even)
+# print("Largest Number =", largest)
+# print("Smallest Number =", smallest)
+
+
+
+
+
+# Q41. Print numbers from 1 to 100.
+# for i in range(101):
+#     print(i)
+
+
+
+# Q42. Print stock prices from a given list.
+# num=[1,2,3,4,5,6,7,8,9,10]
+# print(num)
+
+
+
+
+
+
+
+# Q43. Count prices above 100.
+# prices = []
+# count = 0
+# for i in range(5):
+#     price = int(input("Enter price: "))
+#     prices.append(price)
+
+# for price in prices:
+#     if price > 100:
+#         count += 1
+# print("Prices =", prices)
+# print("Prices above 100 =", count)
+
+    
+
+
+
+# Q44. Count prices below 100.
+# prices = []
+# count = 0
+# for i in range(5):
+#     price = int(input("Enter price: "))
+#     prices.append(price)
+
+# for price in prices:
+#     if price < 100:
+#         count += 1
+# print("Prices =", prices)
+# print("Prices above 100 =", count)
+
+
+
+
+
+# Q45. Count positive number.
+# numbers = []
+# count = 0
+# for i in range(5):
+#     num = int(input("Enter number: "))
+#     numbers.append(num)
+# for num in numbers:
+#     if num > 0:
+#         count += 1
+# print("Numbers =", numbers)
+# print("Positive numbers =", count)
+
+
+
+
+# Q46. Count negative number.
+# numbers = []
+# count = 0
+# for i in range(5):
+#     num = int(input("Enter number: "))
+#     numbers.append(num)
+
+# for num in numbers:
+#     if num < 0:
+#         count += 1
+
+# print("Numbers =", numbers)
+# print("negative numbers =", count)
+
+
+
 

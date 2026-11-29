@@ -425,5 +425,118 @@ else:
 # print("negative numbers =", count)
 
 
+#  Q1 — Positive Filter System
+#  Take 10 numbers:
+#  Count positive numbers
+#  Sum only positive numbers
+#  Ignore negatives
 
+# numbers=[]
+# count=0
+# sum=0
+# for i in range(10):
+#  num=int(input('enter the number'))
+#  numbers.append(num)
+
+# for num in numbers:
+#  if num > 0:
+#        count += 1
+#        sum += num
+      
+# print(f'numbers{numbers}')
+# print(f'Positive numbers {count}')
+# print(f'sum={sum}') 
+
+
+
+
+
+
+
+
+ # Q3 — Threshold Analyzer
+ # Take 10 numbers:
+ # Count numbers > 30
+ # Sum numbers > 30
+ 
+
+# numbers=[]
+# count=0
+# sum=0
+# for i in range(10):
+#    num=int(input('enter the number'))
+#    numbers.append(num)
+
+#    if num >30:
+#           count += 1
+#           sum += num 
+# print(f'count number{count}')          
+# print(f'sum number{sum}')             
+ 
+          
+
+
+
+
+
+
+
+
+# Q5 — Zero Detector System
+# Take 10 numbers:
+# Count zeros
+# Count non-zero numbers
+# Sum only non-zero numbers
+
+# numbers=[]
+# zero_count=0
+# non_zero_count=0
+# sum=0
+# for i in range(10):
+#  num=int(input('enter the number'))
+#  numbers.append(num)
+
+#  if num == 0:
+#   zero_count += 1
+#  else:
+#   non_zero_count +=1
+#   sum += num
+# print(f'zero{zero_count}')
+# print(f'non-zero {non_zero_count}')
+# print(f'sum={sum}') 
+
+
+
+
+
+
+
+
+
+ # Q6 — Dual Condition Filter
+ # Take 10 numbers:
+ # Count numbers > 50 AND even
+ # Count numbers > 50 AND odd
+ # Sum only numbers > 50
+
+# numbers = []
+# count_even = 0
+# count_odd = 0
+# total = 0
+
+# for i in range(10):
+#     num = int(input("Enter a number: "))
+#     numbers.append(num)
+
+#     if num > 50:
+#         total += num
+
+#         if num % 2 == 0:
+#             count_even += 1
+#         else:
+#             count_odd += 1
+
+# print(f"Even count = {count_even}")
+# print(f"Odd count = {count_odd}")
+# print(f"Sum of numbers > 50 = {total}")
 

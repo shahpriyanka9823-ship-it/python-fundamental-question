@@ -582,7 +582,58 @@ else:
 
 
 
+# list = []
+# positive_sum = 0
+# positive_count = 0
 
+# for num in range(10):
+#     if num > 0:
+#         list.append(num)
+#         positive_sum + num
+#         positive_count +=1
+
+#     else:
+#         continue
+
+# print(f'List of +v number:{list}')
+# print(f'Positive Count:{positive_count}\n positive Sum:{positive_sum}')
+
+
+
+
+
+
+
+
+
+
+
+list = []
+positive_counter = 0
+positive_sum = 0
+
+negative_counter = 0
+negative_sum =0
+
+user_input = int(input('Enter list size:'))
+
+for num in range(user_input):
+    user_numbers_input = int(input('Enter a number:'))
+    list.append(user_numbers_input)
+
+    if num % 2 == 0:
+        positive_counter += 1
+        positive_sum  += num
+
+    else:
+        negative_counter += 1
+        negative_sum  += num
+  
+print(f'total postive Counter:{positive_counter}')
+print(f'Total Postive Sum:{positive_sum}')
+
+print(f'Negative Counter:{negative_counter}')
+print(f'Total Negative sum:{negative_sum}')
 
 
 

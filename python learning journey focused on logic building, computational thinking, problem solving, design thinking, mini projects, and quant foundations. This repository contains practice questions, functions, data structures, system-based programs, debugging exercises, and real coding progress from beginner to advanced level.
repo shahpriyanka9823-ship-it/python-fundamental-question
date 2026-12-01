@@ -539,3 +539,50 @@ else:
 # print(f"Odd count = {count_odd}")
 # print(f"Sum of numbers > 50 = {total}")
 
+
+
+
+
+
+
+
+
+# print('Enter 200 to exit')
+
+# previous_holder_number = None
+# total_up_trends = 0
+
+# while True:
+#     user_input = int(input('Enter a Number: '))
+
+#     if user_input == 200:
+#         print('Program Exit')
+#         break
+
+#     if previous_holder_number is None:
+#         previous_holder_number = user_input
+#         continue
+
+#     if user_input > previous_holder_number:
+#         print(f'UP Trend: {previous_holder_number} → {user_input}')
+#         total_up_trends += 1
+
+#     elif user_input < previous_holder_number:
+#         print(f'DOWN Trend: {previous_holder_number} → {user_input}')
+
+#     else:
+#         print('Sideways: No change')
+
+#     previous_holder_number = user_input
+
+# print(f'Total UP trends: {total_up_trends}')
+
+
+
+
+
+
+
+
+
+

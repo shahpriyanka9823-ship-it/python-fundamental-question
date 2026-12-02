@@ -639,6 +639,53 @@ print(f'Total Negative sum:{negative_sum}')
 
 
 
+Q. Student Marks and Grade Management System
+
+Write a Python program to input the name and marks of 5 subjects (English, Nepali, Mathematics, Science, and Social Studies) for 3 students.
+
+The program should:
+1. Calculate the total marks of each student.
+2. Calculate the percentage.
+3. Display the student's name, total marks, and percentage.
+4. Calculate the grade 
+
+
+for i in range(3):
+
+    name = input('Enter the name: ')
+
+    mark1 = int(input('Enter English marks: '))
+    mark2 = int(input('Enter Nepali marks: '))
+    mark3 = int(input('Enter Math marks: '))
+    mark4 = int(input('Enter Science marks: '))
+    mark5 = int(input('Enter Social marks: '))
+
+    total = mark1 + mark2 + mark3 + mark4 + mark5
+
+    percentage = total / 5
+
+    print('Name:', name)
+    print('Total:', total)
+    print('Percentage:', percentage, '%')
+
+    if percentage >= 90:
+        print('Grade A+')
+
+    elif percentage >= 80:
+        print('Grade A')
+
+    elif percentage >= 70:
+        print('Grade B')
+
+    elif percentage >= 60:
+        print('Grade C')
+
+    elif percentage >= 40:
+        print('Grade D')
+
+    else:
+        print('Fail')
+
 
 
 

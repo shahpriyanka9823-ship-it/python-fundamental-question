@@ -694,3 +694,32 @@ for i in range(3):
 
 
 
+# Q2. Number Guessing Game
+# Store a secret number.
+# - Allow the user to guess 5 times.
+# - Print "Too high" if the guess is greater.
+# - Print "Too low" if the guess is smaller.
+# - Display "Correct" when the guess matches.
+
+
+secret_number = 8
+
+for i in range(5):
+
+    num = int(input('Enter the number: '))
+
+    if num > secret_number:
+        print('Too high')
+
+    elif num < secret_number:
+        print('Too low')
+
+    else:
+        print('Correct')
+        break
+
+
+
+
+
+

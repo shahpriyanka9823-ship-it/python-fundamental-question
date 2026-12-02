@@ -820,7 +820,6 @@ print("Stock prices:", stocks)
 
 # Q2. Append a new price.
 stocks=[1,2,3,4]
-
 stocks.append(5)
 print("new prices:", stocks)
 
@@ -828,9 +827,38 @@ print("new prices:", stocks)
 
 # Q3. Remove a price from a list.
 stocks=[1,2,3,4,5]
-
 stocks.remove(5)
 print("new prices:", stocks)
+
+
+# Q4. Update a particular price.
+stocks=[1,2,3,4,5]
+stocks[1] = 50
+print("Updated prices:", stocks)
+
+
+
+
+# Q5. Access the first and last prices.
+stocks=[1,2,3,4,5]
+print("First price:", stocks[0])
+print("Last price:", stocks[4])
+
+
+
+
+# Q7. Count duplicate prices.
+
+ prices = [10, 20, 30, 10, 40, 20, 10]
+
+ for num in prices:
+     count = prices.count(num)
+
+     if count > 1:
+         print(num, "appears", count, "times")
+
+
+
 
 
 

@@ -723,3 +723,43 @@ for i in range(5):
 
 
 
+## Q3. Simple Calculator
+
+# Write a program that takes two numbers and an operator (`+`, `-`, `*`, `/`) from the user.
+
+# - Perform the calculation.
+# - Display the result.
+# - If the operator is invalid, print "Invalid operator".
+# - If the user divides by zero, print "Cannot divide by zero".
+
+
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+operator = input("Enter operator (+, -, *, /): ")
+
+if operator == "+":
+    result = num1 + num2
+    print("Result:", result)
+
+elif operator == "-":
+    result = num1 - num2
+    print("Result:", result)
+
+elif operator == "*":
+    result = num1 * num2
+    print("Result:", result)
+
+elif operator == "/":
+    if num2 == 0:
+        print("Cannot divide by zero")
+    else:
+        result = num1 / num2
+        print("Result:", result)
+
+else:
+    print("Invalid operator")
+
+
+

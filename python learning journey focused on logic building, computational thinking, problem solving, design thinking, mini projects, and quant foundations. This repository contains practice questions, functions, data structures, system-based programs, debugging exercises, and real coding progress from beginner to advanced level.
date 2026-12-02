@@ -850,13 +850,41 @@ print("Last price:", stocks[4])
 # Q7. Count duplicate prices.
 
  prices = [10, 20, 30, 10, 40, 20, 10]
-
  for num in prices:
      count = prices.count(num)
 
      if count > 1:
          print(num, "appears", count, "times")
 
+
+
+
+# Q8. Reverse a price list without reverse().
+stocks=[1,2,3,4,5]
+
+print("Reversed prices:", stocks[::-1])
+
+
+
+
+
+# Q9. Separate positive and negative price changes.
+
+changes = [10, -5, 20, -15, 0, 30, -10]
+
+positive = []
+negative = []
+
+for num in changes:
+
+    if num > 0:
+        positive.append(num)
+
+    elif num < 0:
+        negative.append(num)
+
+print("Positive changes:", positive)
+print("Negative changes:", negative)
 
 
 

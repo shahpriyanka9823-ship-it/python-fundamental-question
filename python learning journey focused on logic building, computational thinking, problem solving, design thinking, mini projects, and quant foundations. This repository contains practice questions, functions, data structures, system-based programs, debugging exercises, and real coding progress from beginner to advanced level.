@@ -763,3 +763,37 @@ else:
 
 
 
+
+
+
+## Q4.Daily Expense Tracker
+
+# Take expenses for 7 days.
+
+# - Calculate total expenses.
+# - Find the highest expense.
+# - Find the lowest expense.
+# - Calculate average expenses.
+
+expenses = []
+
+for i in range(7):
+    amount = int(input("Enter day expense: "))
+    expenses.append(amount)
+
+
+total = sum(expenses)
+
+highest = max(expenses)
+lowest = min(expenses)
+
+average = total / 7
+
+print("\n===== EXPENSE REPORT =====")
+
+print("All expenses:", expenses)
+print("Total expense:", total)
+print("Highest expense:", highest)
+print("Lowest expense:", lowest)
+print("Average expense:", average)
+

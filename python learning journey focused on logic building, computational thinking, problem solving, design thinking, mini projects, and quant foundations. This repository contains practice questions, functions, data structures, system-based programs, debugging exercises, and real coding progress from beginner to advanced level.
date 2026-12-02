@@ -797,3 +797,40 @@ print("Highest expense:", highest)
 print("Lowest expense:", lowest)
 print("Average expense:", average)
 
+
+
+
+
+
+
+
+
+# LISTS QUESTIONS
+
+# Q1. Store 10 stock prices in a list.
+stocks = []
+
+for i in range(10):
+    num = int(input("Enter stock price: "))
+    stocks.append(num)
+print("Stock prices:", stocks)
+
+
+
+
+# Q2. Append a new price.
+stocks=[1,2,3,4]
+
+stocks.append(5)
+print("new prices:", stocks)
+
+
+
+# Q3. Remove a price from a list.
+stocks=[1,2,3,4,5]
+
+stocks.remove(5)
+print("new prices:", stocks)
+
+
+

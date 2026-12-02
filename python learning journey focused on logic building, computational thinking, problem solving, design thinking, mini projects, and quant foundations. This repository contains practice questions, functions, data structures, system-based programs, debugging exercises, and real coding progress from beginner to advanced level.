@@ -890,3 +890,41 @@ print("Negative changes:", negative)
 
 
 
+# Q11. Find all prices above 100.
+prices = [50, 120, 80, 200, 150, 90, 300]
+
+for price in prices:
+    if price > 100:
+        print(price)
+
+
+
+
+
+# Q12. Find all prices below 100.
+prices = [50, 120, 80, 200, 150, 90, 300]
+
+for price in prices:
+    if price <  100:
+        print(price)
+
+
+
+# Q13. Separate bullish and bearish price changes.
+
+prices = [10, -5, 20, -15, 8, -3, 12]
+
+bullish = []
+bearish = []
+
+for price in prices:
+    if price > 0:
+        bullish.append(price)
+
+    elif price < 0:
+        bearish.append(price)
+
+print("Bullish changes:", bullish)
+print("Bearish changes:", bearish)
+
+

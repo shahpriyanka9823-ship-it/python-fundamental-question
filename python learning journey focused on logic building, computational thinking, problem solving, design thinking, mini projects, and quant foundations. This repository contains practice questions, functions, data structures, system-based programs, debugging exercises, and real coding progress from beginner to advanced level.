@@ -871,12 +871,10 @@ print("Reversed prices:", stocks[::-1])
 # Q9. Separate positive and negative price changes.
 
 changes = [10, -5, 20, -15, 0, 30, -10]
-
 positive = []
 negative = []
 
 for num in changes:
-
     if num > 0:
         positive.append(num)
 
@@ -952,7 +950,10 @@ DAY 01 — VARIABLES, INPUT & OUTPUT
 # Stock_obj = Stock()
 
 # print(Stock_obj.Stock_price())
-#-------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
 # # Q03. Calculate the difference between two prices.
 # class DiffrencePrices:
 #     def _init_(self):

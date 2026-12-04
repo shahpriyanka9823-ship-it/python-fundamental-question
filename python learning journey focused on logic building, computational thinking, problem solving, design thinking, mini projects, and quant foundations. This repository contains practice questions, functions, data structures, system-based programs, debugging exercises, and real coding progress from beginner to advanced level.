@@ -948,7 +948,6 @@ DAY 01 — VARIABLES, INPUT & OUTPUT
 #         return(sum)
 
 # Stock_obj = Stock()
-
 # print(Stock_obj.Stock_price())
 
 
@@ -971,6 +970,7 @@ DAY 01 — VARIABLES, INPUT & OUTPUT
 
 # DiffrencePrices_obj  = DiffrencePrices()
 # print(DiffrencePrices_obj.Diffrence())
+
 
 
 
@@ -1002,7 +1002,6 @@ DAY 01 — VARIABLES, INPUT & OUTPUT
 
 
 # Q06. Calculate 5% of investment capital.
-
 # class Investement:
 #     def _init_(self):
 #         pass
@@ -1017,5 +1016,4 @@ DAY 01 — VARIABLES, INPUT & OUTPUT
 #         return(f'Your persentage of capital:{result}')
 
 # Investement_obj= Investement()
-
 # print(Investement_obj.invest())

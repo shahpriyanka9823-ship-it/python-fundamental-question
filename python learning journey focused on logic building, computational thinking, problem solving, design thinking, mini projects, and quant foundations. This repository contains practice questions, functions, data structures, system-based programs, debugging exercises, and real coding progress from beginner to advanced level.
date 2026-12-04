@@ -971,7 +971,7 @@ DAY 01 — VARIABLES, INPUT & OUTPUT
 # DiffrencePrices_obj  = DiffrencePrices()
 # print(DiffrencePrices_obj.Diffrence())
 
-#--------------------------------------------------------------------------------------------------------------------------------
+
 
 # Q04. Calculate the average of three prices.
 # class AvgOfThreePrice:
@@ -999,7 +999,6 @@ DAY 01 — VARIABLES, INPUT & OUTPUT
 # print(AvgOfThreePrice_obj.avgPrice())
 
 
-#-----------------------------------------------------------------------------------------------------------------------------------------
 
 # Q06. Calculate 5% of investment capital.
 

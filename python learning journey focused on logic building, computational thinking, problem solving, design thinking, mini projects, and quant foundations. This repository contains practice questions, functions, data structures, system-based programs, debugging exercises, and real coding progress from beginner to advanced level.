@@ -1017,3 +1017,20 @@ DAY 01 — VARIABLES, INPUT & OUTPUT
 
 # Investement_obj= Investement()
 # print(Investement_obj.invest())
+
+
+
+
+
+
+# Practice questions
+# 1. Print every element using a for loop.
+for i in range(10):
+    num=input('enter the number ')
+    print(num)
+
+
+
+
+
+

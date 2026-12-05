@@ -1066,6 +1066,7 @@ print("Total even numbers:", count)
 
 
 
+
 # 5. Count odd numbers.
 count=0
 for i in range(5):
@@ -1073,6 +1074,7 @@ for i in range(5):
     if num % 2 !=0:
         count += 1
 print("count odd",count)
+
 
 
 
@@ -1087,6 +1089,8 @@ print("Numbers greater than 50:")
 for num in numbers:
     if num > 50:
         print(num)
+
+
 
 
 # 7. Find the largest number without using max().
@@ -1120,3 +1124,48 @@ for num in numbers:
         smallest = num
 
 print("Largest number:", smallest)
+
+
+
+
+# 10. Print only positive numbers.
+
+numbers = []
+
+for i in range(5):
+    num = int(input("Enter the number: "))
+    numbers.append(num)
+
+print("Positive numbers:")
+
+for num in numbers:
+    if num > 0:
+        print(num)
+
+
+
+
+# 11. Find the sum of even numbers.
+sum=0
+
+for i in range(5):
+    num = int(input("Enter the number: "))
+
+    if num % 2 == 0:
+        sum += num
+
+print("Total even numbers:", sum)
+
+
+
+
+# 12. Print each element with its index.
+numbers = []
+
+for i in range(5):
+    num = int(input("Enter the number: "))
+    numbers.append(num)
+
+for i in range(len(numbers)):
+    print("Index:", i, "Element:", numbers[i])
+

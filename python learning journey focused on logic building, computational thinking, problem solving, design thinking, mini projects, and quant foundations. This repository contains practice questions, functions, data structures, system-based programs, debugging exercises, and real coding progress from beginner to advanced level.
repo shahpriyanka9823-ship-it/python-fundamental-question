@@ -1169,3 +1169,52 @@ for i in range(5):
 for i in range(len(numbers)):
     print("Index:", i, "Element:", numbers[i])
 
+
+
+
+
+# Phase 5: List Logical Problems
+# Goal: Develop independent problem-solving skills.
+# 1. Reverse a list without using reverse().
+num=[1,2,3,4,5,6]
+print(num[::-1])
+
+
+
+
+# 2. Find the second-largest number.
+num = [1, 2, 3, 4, 5, 6]
+
+largest = num[0]
+second = num[0]
+
+for i in num:
+    if i > largest:
+        second = largest
+        largest = i
+
+    elif i > second and i != largest:
+        second = i
+
+print("largest number:", largest)
+print("Second largest number:", second)
+
+
+
+
+# 3. Find the second-smallest number.
+num = [1, 2, 3, 4, 5, 6]
+
+smallest = num[0]
+second = num[0]
+
+for i in num:
+    if i < smallest:
+        second = smallest
+        smallest = i
+
+    elif i < second and i != smallest:
+        second = i
+
+print("Smallest:", smallest)
+print("Second smallest:", second)

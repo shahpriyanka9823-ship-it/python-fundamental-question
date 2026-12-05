@@ -1031,6 +1031,37 @@ for i in range(10):
 
 
 
+# 2. Calculate the sum of all numbers.
+total = 0
 
+for i in range(5):
+    num = int(input("Enter the number: "))
+    total = total + num
+print("Total sum:", total)
+
+
+# 3. Calculate the average.
+total = 0
+
+for i in range(5):
+    num = int(input("Enter the number: "))
+    total = total + num
+
+average = total / 5
+print("Average:", average)
+
+
+
+
+# 4. Count even numbers.
+count = 0
+
+for i in range(5):
+    num = int(input("Enter the number: "))
+
+    if num % 2 == 0:
+        count += 1
+
+print("Total even numbers:", count)
 
 

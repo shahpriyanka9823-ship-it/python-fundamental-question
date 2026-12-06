@@ -1,0 +1,74 @@
+# Start
+#   |
+# Create Empty Cart
+#   |
+# Display Menu
+#   |
+# User Selects Option
+#   |
+#   |--- 1. Add Product
+#   |--- 2. Remove Product
+#   |--- 3. Display Products
+#   |--- 4. Search Product
+#   |--- 5. Count Products
+#   |--- 6. Clear Cart
+#   |--- 7. Exit
+#   |
+# Repeat Until Exit
+
+
+
+
+cart = []
+
+while True:
+
+    print("\n----- SHOPPING CART -----")
+    print("1. Add Product")
+    print("2. Remove Product")
+    print("3. Display Products")
+    print("4. Search Product")
+    print("5. Count Products")
+    print("6. Clear Cart")
+    print("7. Exit")
+
+    choice = input("Enter your choice: ")
+
+    if choice == "1":
+        product = input("Enter product name: ")
+        cart.append(product)
+        print(product, "added successfully!")
+
+    elif choice == "2":
+        product = input("Enter product to remove: ")
+
+        if product in cart:
+            cart.remove(product)
+            print(product, "removed successfully!")
+        else:
+            print("Product not found!")
+
+    elif choice == "3":
+        print("Your cart:", cart)
+
+    elif choice == "4":
+        product = input("Enter product to search: ")
+
+        if product in cart:
+            print(product, "is available!")
+        else:
+            print("Product not found!")
+
+    elif choice == "5":
+        print("Total products:", len(cart))
+
+    elif choice == "6":
+        cart.clear()
+        print("Cart cleared successfully!")
+
+    elif choice == "7":
+        print("Thank you for shopping!")
+        break
+
+    else:
+        print("Invalid choice!")

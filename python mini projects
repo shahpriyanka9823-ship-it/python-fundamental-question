@@ -223,3 +223,153 @@ while True:
     else:
         print("Invalid choice!")
 
+
+
+
+
+
+
+
+
+# Start
+#   |
+# Create Inventory
+#   |
+# Display Menu
+#   |
+# User Selects Option
+#   |
+#   |--- 1. Add Product
+#   |--- 2. Display Inventory
+#   |--- 3. Search Product
+#   |--- 4. Update Quantity
+#   |--- 5. Update Price
+#   |--- 6. Delete Product
+#   |--- 7. Calculate Total Value
+#   |--- 8. Find Expensive Product
+#   |--- 9. Find Cheapest Product
+#   |--- 10. Low Stock Products
+#   |--- 11. Exit
+#   |
+# Repeat Until Exit
+
+
+
+
+
+inventory = []
+
+while True:
+
+    print("\n----- INVENTORY MANAGEMENT -----")
+    print("1. Add Product")
+    print("2. Display Inventory")
+    print("3. Search Product")
+    print("4. Update Quantity")
+    print("5. Update Price")
+    print("6. Delete Product")
+    print("7. Calculate Total Value")
+    print("8. Find Expensive Product")
+    print("9. Find Cheapest Product")
+    print("10. Low Stock Products")
+    print("11. Exit")
+
+    choice = input("Enter your choice: ")
+
+    if choice == "1":
+        name = input("Enter product name: ")
+        quantity = int(input("Enter quantity: "))
+        price = float(input("Enter price: "))
+
+        inventory.append([name, quantity, price])
+        print("Product added!")
+
+    elif choice == "2":
+        print("Inventory:", inventory)
+
+    elif choice == "3":
+        name = input("Enter product name: ")
+
+        for product in inventory:
+            if product[0] == name:
+                print("Product found:", product)
+                break
+        else:
+            print("Product not found!")
+
+    elif choice == "4":
+        name = input("Enter product name: ")
+
+        for product in inventory:
+            if product[0] == name:
+                product[1] = int(input("Enter new quantity: "))
+                print("Quantity updated!")
+                break
+        else:
+            print("Product not found!")
+
+    elif choice == "5":
+        name = input("Enter product name: ")
+
+        for product in inventory:
+            if product[0] == name:
+                product[2] = float(input("Enter new price: "))
+                print("Price updated!")
+                break
+        else:
+            print("Product not found!")
+
+    elif choice == "6":
+        name = input("Enter product name: ")
+
+        for product in inventory:
+            if product[0] == name:
+                inventory.remove(product)
+                print("Product deleted!")
+                break
+        else:
+            print("Product not found!")
+
+    elif choice == "7":
+        total = 0
+
+        for product in inventory:
+            total = total + (product[1] * product[2])
+
+        print("Total inventory value:", total)
+
+    elif choice == "8":
+        if len(inventory) > 0:
+            expensive = inventory[0]
+
+            for product in inventory:
+                if product[2] > expensive[2]:
+                    expensive = product
+
+            print("Expensive product:", expensive)
+        else:
+            print("Inventory is empty!")
+
+    elif choice == "9":
+        if len(inventory) > 0:
+            cheapest = inventory[0]
+
+            for product in inventory:
+                if product[2] < cheapest[2]:
+                    cheapest = product
+
+            print("Cheapest product:", cheapest)
+        else:
+            print("Inventory is empty!")
+
+    elif choice == "10":
+        for product in inventory:
+            if product[1] < 5:
+                print("Low stock:", product)
+
+    elif choice == "11":
+        print("Thank you!")
+        break
+
+    else:
+        print("Invalid choice!")

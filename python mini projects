@@ -373,3 +373,201 @@ while True:
 
     else:
         print("Invalid choice!")
+
+
+
+
+
+
+// # Q5 — Zero Detector System
+// # Take 10 numbers:
+// # Count zeros
+// # Count non-zero numbers
+// # Sum only non-zero numbers
+---------------------------------------------------------------------using js----------------------------------------------------------------------------------
+// let zero_counter = 0;
+// let non_zero_counter = 0;
+// let sum_non_counter = 0;
+
+// for(let num =1; num <= 10; num++){
+//   let user_input = Number(prompt('Enter a Number:'))
+
+//   if(user_input == 0){
+//     zero_counter +=1;
+//   };
+//   else{
+//     non_zero_counter +=1;
+//     sum_non_counter =+ num;
+//   };
+// };
+// console.log(`Zero Entered Number Counter:${zero_counter}`);
+// console.log(`Non Zero Counter:${non_zero_counter}`);
+// console.log(`Sum of non Zero Entered Number:${sum_non_counter}`);
+
+
+
+-----------------------------------------------------------------------------QUESTION6 7--------------------------------------------------------------------------
+// # Q6 — Dual Condition Filter
+// # Take 10 numbers:
+// # Count numbers > 50 AND even
+// # Count numbers > 50 AND odd
+// # Sum only numbers > 50
+---------------------------------------------------------------------using js----------------------------------------------------------------------------------
+// let LESS_THEN_fifty_counter = 0;
+// let LESS_THEN_fifty_counter_list = [];
+// let GREATER_THEN_fifty_counter = 0;
+// let GREATER_THEN_fifty_list = [];
+// let GREATER_THEN_fifty_even_list = [];
+// let GREATER_THEN_fifty_even_counter = 0;
+// let GREATER_THEN_fifty_odd_list = [];
+// let GREATER_THEN_fifty_odd_counter = 0;
+// let counter = 0;
+
+// while (true) {
+//   let user_number = Number(prompt('Enter a Number:'));
+//   counter += 1;
+
+//   if (user_number >= 50) {
+//     GREATER_THEN_fifty_list.push(user_number);
+//     GREATER_THEN_fifty_counter += 1;
+    
+//     if (user_number % 2 == 0) {
+//       GREATER_THEN_fifty_even_list.push(user_number);
+//       GREATER_THEN_fifty_even_counter += 1;
+//     } else {
+//       GREATER_THEN_fifty_odd_list.push(user_number);
+//       GREATER_THEN_fifty_odd_counter += 1;
+//     }
+//   } else {
+//     LESS_THEN_fifty_counter += 1;
+//     LESS_THEN_fifty_counter_list.push(user_number);
+//   }
+
+//   // Break condition moved to the end so it checks after processing the 10th number
+//   if (counter >= 10) {
+//     break;
+//   }
+// }
+
+// console.log(`LESS_THEN_fifty_counter: ${LESS_THEN_fifty_counter}`);
+// console.log(`LESS_THEN_fifty_counter_list: ${LESS_THEN_fifty_counter_list}`);
+// console.log(`GREATER_THEN_fifty_counter: ${GREATER_THEN_fifty_counter}`);
+// console.log(`GREATER_THEN_fifty_list: ${GREATER_THEN_fifty_list}`);
+// console.log(`GREATER_THEN_fifty_even_list: ${GREATER_THEN_fifty_even_list}`);
+// console.log(`GREATER_THEN_fifty_even_counter: ${GREATER_THEN_fifty_even_counter}`);
+// console.log(`GREATER_THEN_fifty_odd_list: ${GREATER_THEN_fifty_odd_list}`);
+// console.log(`GREATER_THEN_fifty_odd_counter: ${GREATER_THEN_fifty_odd_counter}`);
+
+
+
+---------------------------------------------------------------------Question 8----------------------------------------------------------------------------------
+// # Q7 — Range Analyzer
+// # Take 10 numbers:
+// # Count numbers between 10 and 100
+// # Sum numbers in this range
+// # Find smallest number in range
+---------------------------------------------------------------------using js----------------------------------------------------------------------------------
+// array_obj = []
+
+// for(let num =1; num <= 10; num++){
+//   let user_input = Number(prompt('Enter a number:'))
+//   if(user_input <= 10 && user_input >=100){
+//     array_obj.push(user_input)
+//   }
+//   else{
+//     continue
+//   }
+// }
+// console.log(`Your Obj:${array_obj}`)
+// console.log(`Your Obj:${Math.min.apply(null,array_obj)}`)
+
+
+
+
+# 🔥 LEVEL 2 — Trend Logic
+# Q11
+# Print:
+# UP
+# DOWN
+# SAME
+# for every comparison.
+---------------------------------------------------------------------Question 9----------------------------------------------------------------------------------
+# current_number = 0
+# previous_number = 0
+# num_of_obj = []
+-----------------------------------------------------------------------------Using python----------------------------------------------------------------------
+# for num in range(10):
+#     user_input = int(input('Enter a Number:'))
+#     num_of_obj.append(user_input)
+
+#     current_number = user_input
+#     previous_number = user_input
+
+#     if previous_number >= current_number:
+#         print(f'Up trend')
+#         print(f'up trend Number:{user_input}')
+#         print(f'previous Number:{previous_number}')
+
+#     else:
+#         print(f'down trend')
+#         print(f'down trend Number:{user_input}')
+#         print(f'previous Number:{previous_number}')
+        
+---------------------------------------------------------------------Question 10-----------------------------------------------------------------------------
+                              
+
+# Q12
+# Count total UP trends.
+# Example:
+# 2 → 5
+-----------------------------------------------------------------------------Using python----------------------------------------------------------------------
+print('When you enter 200 then Program Exit automatically!')
+
+previous_holder_number = 0
+
+while True:
+    user_input = int(input('Enter a Number:'))
+
+    if user_input == 200:
+        print(f'program Exit you entered:{user_input}')
+        break
+
+    elif previous_holder_number > user_input:
+        print(f'Up trend, previous Number{previous_holder_number} and curent Number{user_input}')
+
+    else:
+        print(f'Down trend, previous Number:{previous_holder_number} and curent Number:{user_input}')
+        
+previous_holder_number = user_input
+
+
+
+# print('Enter 200 to exit')
+
+# previous_holder_number = None
+# total_up_trends = 0
+
+# while True:
+#     user_input = int(input('Enter a Number: '))
+
+#     if user_input == 200:
+#         print('Program Exit')
+#         break
+
+#     if previous_holder_number is None:
+#         previous_holder_number = user_input
+#         continue
+
+#     if user_input > previous_holder_number:
+#         print(f'UP Trend: {previous_holder_number} → {user_input}')
+#         total_up_trends += 1
+
+#     elif user_input < previous_holder_number:
+#         print(f'DOWN Trend: {previous_holder_number} → {user_input}')
+
+#     else:
+#         print('Sideways: No change')
+
+#     previous_holder_number = user_input
+
+# print(f'Total UP trends: {total_up_trends}')

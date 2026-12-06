@@ -468,7 +468,6 @@ while True:
 // # Find smallest number in range
 ---------------------------------------------------------------------using js----------------------------------------------------------------------------------
 // array_obj = []
-
 // for(let num =1; num <= 10; num++){
 //   let user_input = Number(prompt('Enter a number:'))
 //   if(user_input <= 10 && user_input >=100){

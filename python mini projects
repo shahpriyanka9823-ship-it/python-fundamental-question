@@ -72,3 +72,154 @@ while True:
 
     else:
         print("Invalid choice!")
+
+
+
+
+
+
+
+
+
+
+# Start
+#   |
+# Create Student Records
+#   |
+# Display Menu
+#   |
+# User Selects Option
+#   |
+#   |--- 1. Add Student
+#   |--- 2. Display Students
+#   |--- 3. Calculate Total
+#   |--- 4. Calculate Average
+#   |--- 5. Find Topper
+#   |--- 6. Search Student
+#   |--- 7. Update Marks
+#   |--- 8. Delete Student
+#   |--- 9. Pass / Fail
+#   |--- 10. Exit
+#   |
+# Repeat Until Exit
+
+
+
+
+
+record = []
+
+while True:
+
+    print("\n----- STUDENT MANAGEMENT SYSTEM -----")
+    print("1. Add Student")
+    print("2. Display Students")
+    print("3. Calculate Total")
+    print("4. Calculate Average")
+    print("5. Find Topper")
+    print("6. Search Student")
+    print("7. Update Marks")
+    print("8. Delete Student")
+    print("9. Pass / Fail")
+    print("10. Exit")
+
+    choice = input("Enter your choice: ")
+
+    if choice == "1":
+        name = input("Enter student name: ")
+        marks = int(input("Enter marks: "))
+
+        student = {"name": name, "marks": marks}
+        record.append(student)
+
+        print("Student added successfully!")
+
+    elif choice == "2":
+        for student in record:
+            print(student)
+
+    elif choice == "3":
+        total = 0
+        for student in record:
+            total = total + student["marks"]
+
+        print("Total marks:", total)
+
+    elif choice == "4":
+        if len(record) > 0:
+            total = 0
+            for student in record:
+                total = total + student["marks"]
+
+            average = total / len(record)
+            print("Average marks:", average)
+        else:
+            print("No student records!")
+
+    elif choice == "5":
+        if len(record) > 0:
+            topper = record[0]
+
+            for student in record:
+                if student["marks"] > topper["marks"]:
+                    topper = student
+
+            print("Topper:", topper["name"])
+            print("Marks:", topper["marks"])
+        else:
+            print("No student records!")
+
+    elif choice == "6":
+        name = input("Enter student name to search: ")
+        found = False
+
+        for student in record:
+            if student["name"] == name:
+                print("Student found:", student)
+                found = True
+
+        if found == False:
+            print("Student not found!")
+
+    elif choice == "7":
+        name = input("Enter student name: ")
+        found = False
+
+        for student in record:
+            if student["name"] == name:
+                marks = int(input("Enter new marks: "))
+                student["marks"] = marks
+                print("Marks updated!")
+                found = True
+
+        if found == False:
+            print("Student not found!")
+
+    elif choice == "8":
+        name = input("Enter student name to delete: ")
+        found = False
+
+        for student in record:
+            if student["name"] == name:
+                record.remove(student)
+                print("Student deleted!")
+                found = True
+                break
+
+        if found == False:
+            print("Student not found!")
+
+    elif choice == "9":
+        for student in record:
+            if student["marks"] >= 40:
+                print(student["name"], "Pass")
+            else:
+                print(student["name"], "Fail")
+
+    elif choice == "10":
+        print("Thank you!")
+        break
+
+    else:
+        print("Invalid choice!")
+

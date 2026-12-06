@@ -412,6 +412,7 @@ while True:
 // # Count numbers > 50 AND even
 // # Count numbers > 50 AND odd
 // # Sum only numbers > 50
+
 ---------------------------------------------------------------------using js----------------------------------------------------------------------------------
 // let LESS_THEN_fifty_counter = 0;
 // let LESS_THEN_fifty_counter_list = [];
@@ -466,6 +467,7 @@ while True:
 // # Count numbers between 10 and 100
 // # Sum numbers in this range
 // # Find smallest number in range
+
 ---------------------------------------------------------------------using js----------------------------------------------------------------------------------
 // array_obj = []
 // for(let num =1; num <= 10; num++){
@@ -519,6 +521,7 @@ while True:
 # Count total UP trends.
 # Example:
 # 2 → 5
+
 -----------------------------------------------------------------------------Using python----------------------------------------------------------------------
 print('When you enter 200 then Program Exit automatically!')
 

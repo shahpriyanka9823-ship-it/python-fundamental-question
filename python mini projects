@@ -540,8 +540,6 @@ while True:
         
 previous_holder_number = user_input
 
-
-
 # print('Enter 200 to exit')
 
 # previous_holder_number = None

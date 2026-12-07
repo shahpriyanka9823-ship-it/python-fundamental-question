@@ -599,3 +599,14 @@ print(user)
 
 
 
+
+
+# 2. Create a student dictionary and print the student's name.
+student= {
+    "name" : "priyanka ",
+    "faculty" :"science",
+    "Rollno" :22,
+
+}
+
+print(student["name"])

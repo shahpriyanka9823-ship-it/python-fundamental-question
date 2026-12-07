@@ -725,3 +725,23 @@ user = {
 }
 
 print(len(user.items()))
+
+
+
+
+
+
+
+# 10. Check whether the key ""name"" exists in a dictionary.
+user = {
+    "name": "priyanka",
+    "age": 22,
+    "address": "bhaktapur",
+    "education": "bachelor"
+}
+
+for i in user.keys():
+    if i == "name":
+        print("present")
+    else:
+        print("not present")    

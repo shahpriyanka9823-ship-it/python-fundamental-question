@@ -678,4 +678,50 @@ user={
     "education":"bachelor"
 }
 for i in user.keys():
- print(user)
+ print(i)
+
+
+
+
+# 8. Print all values using "values()".
+user = {
+    "name": "priyanka",
+    "age": 22,
+    "address": "bhaktapur",
+    "education": "bachelor"
+}
+
+for i in user.values():
+    print(i)
+
+
+
+
+
+
+
+# 9. Find the total number of items using "len()".
+
+user = {
+    "name": "priyanka",
+    "age": 22,
+    "address": "bhaktapur",
+    "education": "bachelor"
+}
+
+total = len(user)
+
+print("Total number of items:", total)
+
+
+# or,
+
+
+user = {
+    "name": "priyanka",
+    "age": 22,
+    "address": "bhaktapur",
+    "education": "bachelor"
+}
+
+print(len(user.items()))

@@ -622,3 +622,32 @@ language= {
 
 }
 print(language)
+
+
+
+# 4. Add a new key called "email" to an existing dictionary.
+
+job = {
+    "name":"priyanka",
+    "position":"hacker",
+    "age": 22
+
+}
+
+job["email"]="priyanka@gmail.com"
+print(job)
+
+
+
+
+
+# 5. Update the age of a student.
+job = {
+    "name":"priyanka",
+    "position":"hacker",
+    "age": 22
+
+}
+
+job["age"]=20
+print(job)

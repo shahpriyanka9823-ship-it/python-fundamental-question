@@ -651,3 +651,31 @@ job = {
 
 job["age"]=20
 print(job)
+
+
+
+# 6. Remove the "address" key from a dictionary.
+user={
+    "name":"priyanka ",
+    "age":22,
+    "address": "bhaktapur",
+    "education":"bachelor"
+}
+user.pop("address")
+print(user)
+
+
+
+
+
+
+
+# 7. Print all keys using "keys()".
+user={
+    "name":"priyanka ",
+    "age":22,
+    "address": "bhaktapur",
+    "education":"bachelor"
+}
+for i in user.keys():
+ print(user)

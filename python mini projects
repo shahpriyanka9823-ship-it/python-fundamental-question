@@ -610,3 +610,15 @@ student= {
 }
 
 print(student["name"])
+
+
+
+# 3. Create a dictionary containing five programming languages and their creators.
+language= {
+    "c": "Dennis Ritchie ",
+    "c+" : "Bjarne Stroustrup",
+    "java":"James Gosling",
+    "python":"Guido van Rossum"
+
+}
+print(language)

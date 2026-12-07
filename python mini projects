@@ -571,3 +571,31 @@ previous_holder_number = user_input
 #     previous_holder_number = user_input
 
 # print(f'Total UP trends: {total_up_trends}')
+
+
+
+
+
+
+
+
+# Python Dictionary 
+# – Practice Exercises
+
+# Level 1: Beginner (Basic Understanding)
+
+# Goal: Understand dictionary creation, keys, values, and basic operations.
+
+# 1. Create a dictionary containing your name, age, address, and education.
+user={
+    "name":"priyanka ",
+    "age":22,
+    "address": "bhaktapur",
+    "education":"bachelor"
+}
+
+print(user)
+
+
+
+

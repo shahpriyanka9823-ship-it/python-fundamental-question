@@ -23,3 +23,159 @@ sum=price*quantity
 print(sum)
 
 
+# Flask Blueprints — Short Summary
+# Q1 — Basic Menu System
+
+# 👉 Create a menu with:
+
+# Even/Odd check
+# Positive/Negative check
+# Exit
+# Rules:
+# Keep running until user chooses Exit
+# Each option should work correctly
+
+
+
+# user =input('Press ev for  Odd/Even:\nPress pn for Postive/Negative:')
+# if user == 'ev':
+#     user1=int(input('Enter a number'))
+#     if user1 % 2 == 0:
+#         print(f'{user1}:is positive number')
+#     else:
+#         print(f'{user1}:is negative number')
+
+# else:
+#     print('invalid please enter interger number ')  
+
+    
+# if user == 'pn':
+#     user2=int(input('Enter a Number'))
+#     if user2 > 0:
+#         print(f'{user2}:is Positive number ')
+#     else:
+#         print(f'{user2}:is Negative number')
+# else:
+#     print('invalid please press interger')
+
+
+# Q2 — Calculator System
+# 👉 Menu:
+# Add
+# Subtract
+# Multiply
+# Divide
+# Exit
+# Rules:
+# Ask numbers inside each option
+# Handle division by zero
+
+# while True:
+#     print("\n--- MENU ---")
+#     print("1: Add")
+#     print("2: Subtract")
+#     print("3: Multiply")
+#     print("4: Divide")
+#     print("5: Exit")
+
+#     choice = input("Enter your choice: ")
+
+#     if choice == '5':
+#         print("Exiting program...")
+#         break
+
+#     if choice in {'1', '2', '3', '4'}:
+#         try:
+#             num1 = float(input("Enter number 1: "))
+#             num2 = float(input("Enter number 2: "))
+#         except ValueError:
+#             print("Invalid input. Enter numeric values.")
+#             continue
+
+#         if choice == '1':
+#             result = num1 + num2
+
+#         elif choice == '2':
+#             result = num1 - num2
+
+#         elif choice == '3':
+#             result = num1 * num2
+
+#         elif choice == '4':
+#             if num2 == 0:
+#                 print("Cannot divide by zero.")
+#                 continue
+#             result = num1 / num2
+
+#         print("Result:", result)
+
+#     else:
+#         print("Invalid choice.")
+
+
+
+
+# Q3 — Counter System Menu
+# 👉 Menu:
+# Count even numbers
+# Count odd numbers
+# Count positive numbers
+# Exit
+# Rules:
+# Take 10 numbers from user in each option
+
+
+# print('.....Counter System Menu.....')
+# print('1: for Even/Odd Number Counter:')
+# print('2: for Positive Counter:')
+# print('3: for Exit:')
+
+# even = 0
+# odd =0
+
+# positive = 0
+# negative = 0
+
+
+# user = input('Chose a Number')
+
+# for i in range(10):
+
+#     if user == '3':
+#         print('Program Exit sucessfully')
+#         break
+
+#     elif user == '1':
+#         user1=int(input('Enter a Odd/Even Number'))
+#         if user1 % 2 == 0:
+#             even +=1
+#             print(even,'Even Total Number')
+#         else:
+#             odd +=1
+#             print(odd,'Odd Total Number')
+
+#     elif user == '2':
+#         user2=int(input('Enter a Positive/Negative Number'))
+#         if user2 > 0:
+#             positive +=1
+#             print(positive,'Postive Total Number')
+#         else:
+#             negative +=1
+#             print(negative,'Negative Total Number')
+
+#     else:
+#         print('Typing Envalid ')
+    
+
+# print(f'Total {odd} Odd Number\nTotal {even} Even number')
+# print(f'Total {positive} positive Number\nTotal {negative} negative number')
+
+
+
+
+
+
+
+
+
+

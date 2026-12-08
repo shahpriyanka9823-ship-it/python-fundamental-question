@@ -142,7 +142,6 @@ print(sum)
 # positive = 0
 # negative = 0
 
-
 # user = input('Chose a Number')
 
 # for i in range(10):

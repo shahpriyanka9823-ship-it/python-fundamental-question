@@ -30,7 +30,6 @@ print(sum)
 # Q1 — Basic Menu System
 
 # 👉 Create a menu with:
-
 # Even/Odd check
 # Positive/Negative check
 # Exit
@@ -47,6 +46,7 @@ print(sum)
 #         print(f'{user1}:is positive number')
 #     else:
 #         print(f'{user1}:is negative number')
+
 
 # else:
 #     print('invalid please enter interger number ')  
@@ -75,6 +75,7 @@ print(sum)
 # Rules:
 # Ask numbers inside each option
 # Handle division by zero
+
 
 # while True:
 #     print("\n--- MENU ---")
@@ -112,9 +113,7 @@ print(sum)
 #                 print("Cannot divide by zero.")
 #                 continue
 #             result = num1 / num2
-
 #         print("Result:", result)
-
 #     else:
 #         print("Invalid choice.")
 

@@ -171,7 +171,6 @@ print(sum)
 #     else:
 #         print('Typing Envalid ')
     
-
 # print(f'Total {odd} Odd Number\nTotal {even} Even number')
 # print(f'Total {positive} positive Number\nTotal {negative} negative number')
 

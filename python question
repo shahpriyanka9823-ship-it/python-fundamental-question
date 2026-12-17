@@ -193,4 +193,18 @@ for product, price in products.items():
 
 
 
+# 13. Merge two dictionaries into one.
+dict1 = {
+    "name": "Madhu",
+    "age": 22
+}
+
+dict2 = {
+    "address": "Bhaktapur",
+    "education": "Bachelor"
+}
+
+dict1.update(dict2)
+
+print(dict1)
 

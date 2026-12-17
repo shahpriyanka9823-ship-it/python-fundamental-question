@@ -178,6 +178,17 @@ print(sum)
 
 
 
+# 12. Create a dictionary of five products and their prices. Display each product and its price.
+products = {
+    "Rice": 100,
+    "Sugar": 90,
+    "Oil": 250,
+    "Milk": 80,
+    "Tea": 150
+}
+
+for product, price in products.items():
+    print(product, ":", price)
 
 
 

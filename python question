@@ -290,3 +290,22 @@ average = total / len(students)
 
 print("Total marks:", total)
 print("Average marks:", average)
+
+
+
+
+
+
+
+
+# 18. Create a dictionary and make a copy using "copy()".
+student = {
+    "name": "Madhu",
+    "age": 22,
+    "address": "Bhaktapur"
+}
+
+new_student = student.copy()
+
+print("Original:", student)
+print("Copied:", new_student)

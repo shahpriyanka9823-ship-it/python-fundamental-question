@@ -309,3 +309,17 @@ new_student = student.copy()
 
 print("Original:", student)
 print("Copied:", new_student)
+
+
+
+
+
+# 19. Use "get()" to access a key that may not exist.
+student = {
+    "name": "Madhu",
+    "age": 22,
+    "address": "Bhaktapur"
+}
+
+print(student.get("name"))
+print(student.get("marks"))

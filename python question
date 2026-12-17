@@ -249,3 +249,20 @@ for mark in marks.values():
 
 print("Lowest marks:", lowest)
 
+
+
+
+
+
+# 16. Count how many times each character appears in a string using a dictionary.
+text = "hello"
+
+count = {}
+
+for i in text:
+    if i in count:
+        count[i] += 1
+    else:
+        count[i] = 1
+
+print(count)

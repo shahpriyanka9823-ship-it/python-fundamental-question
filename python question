@@ -208,3 +208,22 @@ dict1.update(dict2)
 
 print(dict1)
 
+
+
+
+
+# 14. Find the highest value in a dictionary.
+marks = {
+    "Madhu": 75,
+    "Riya": 85,
+    "Priya": 65,
+    "Sita": 95
+}
+
+highest = 0
+
+for mark in marks.values():
+    if mark > highest:
+        highest = mark
+
+print("Highest marks:", highest)

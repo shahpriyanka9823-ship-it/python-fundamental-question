@@ -323,3 +323,10 @@ student = {
 
 print(student.get("name"))
 print(student.get("marks"))
+
+
+
+# 20. Create a dictionary using dictionary comprehension to store numbers and their squares.
+squares = {num: num**2 for num in range(1, 6)}
+
+print(squares)

@@ -266,3 +266,27 @@ for i in text:
         count[i] = 1
 
 print(count)
+
+
+
+
+
+
+# 17. Create a dictionary containing five students and their marks. Calculate the average marks.
+students = {
+    "Madhu": 80,
+    "Riya": 70,
+    "Priya": 90,
+    "Sita": 60,
+    "Ram": 100
+}
+
+total = 0
+
+for mark in students.values():
+    total += mark
+
+average = total / len(students)
+
+print("Total marks:", total)
+print("Average marks:", average)

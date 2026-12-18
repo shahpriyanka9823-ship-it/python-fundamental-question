@@ -399,3 +399,42 @@ for name, marks in students.items():
     if marks > 80:
         print(name, marks)
 
+
+
+
+
+# 25. Create a nested dictionary containing information about five students.
+students = {
+    "student1": {
+        "name": "Madhu",
+        "age": 22,
+        "marks": 85
+    },
+
+    "student2": {
+        "name": "Priya",
+        "age": 21,
+        "marks": 90
+    },
+
+    "student3": {
+        "name": "Riya",
+        "age": 22,
+        "marks": 75
+    },
+
+    "student4": {
+        "name": "Sita",
+        "age": 20,
+        "marks": 80
+    },
+
+    "student5": {
+        "name": "Kanchan",
+        "age": 21,
+        "marks": 95
+    }
+}
+
+for key, value in students.items():
+    print(key, value)

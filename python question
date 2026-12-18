@@ -366,3 +366,19 @@ inventory = {
 for product, quantity in inventory.items():
     if quantity < 5:
         print(product, quantity)
+
+
+
+
+
+# 23. Sort a dictionary by its values in ascending order.
+marks = {
+    "Madhu": 75,
+    "Priya": 90,
+    "Riya": 60,
+    "Kanchan": 85
+}
+
+sorted_marks = dict(sorted(marks.items(), key=lambda x: x[1]))
+
+print(sorted_marks)

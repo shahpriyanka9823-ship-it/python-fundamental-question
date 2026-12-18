@@ -348,3 +348,21 @@ for word in words:
         count[word] = 1
 
 print(count)
+
+
+
+
+
+
+# 22. Create an inventory dictionary containing product names and quantities. Find products with quantities below 5.
+inventory = {
+    "apple": 10,
+    "banana": 3,
+    "mango": 2,
+    "orange": 8,
+    "grapes": 4
+}
+
+for product, quantity in inventory.items():
+    if quantity < 5:
+        print(product, quantity)

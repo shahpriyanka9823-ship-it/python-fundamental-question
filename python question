@@ -330,3 +330,21 @@ print(student.get("marks"))
 squares = {num: num**2 for num in range(1, 6)}
 
 print(squares)
+
+
+
+
+# 21. Create a word-frequency counter that counts how many times each word appears in a sentence.
+sentence = "apple banana apple mango banana apple"
+
+words = sentence.split()
+
+count = {}
+
+for word in words:
+    if word in count:
+        count[word] += 1
+    else:
+        count[word] = 1
+
+print(count)

@@ -382,3 +382,20 @@ marks = {
 sorted_marks = dict(sorted(marks.items(), key=lambda x: x[1]))
 
 print(sorted_marks)
+
+
+
+
+# 24. Create a dictionary of students and marks. Display students who scored above 80.
+students = {
+    "Madhu": 75,
+    "Priya": 90,
+    "Riya": 85,
+    "Kanchan": 65,
+    "Sita": 95
+}
+
+for name, marks in students.items():
+    if marks > 80:
+        print(name, marks)
+

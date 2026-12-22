@@ -19,3 +19,30 @@ def BFS(graph, start):
 
 
 
+graph = {
+    'A': ['B', 'C'],
+    'B': ['D', 'E'],
+    'C': ['F'],
+    'D': [],
+    'E': [],
+    'F': []
+}
+
+def DFS(start):
+    visited = []
+    stack = [start]
+
+    while stack:
+        node = stack.pop()
+
+        if node not in visited:
+            print(node, end=" ")
+            visited.append(node)
+
+            for neighbour in reversed(graph[node]):
+                stack.append(neighbour)
+
+print("DFS Traversal:")
+DFS('A')
+
+

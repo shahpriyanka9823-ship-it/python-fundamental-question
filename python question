@@ -446,3 +446,10 @@ for key, value in students.items():
 cube = lambda x: x * x * x
 
 print(cube(3))
+
+
+
+Q2. Write a lambda function to find the largest of two numbers.
+largest = lambda a, b: a if a > b else b
+
+print(largest(10, 20))

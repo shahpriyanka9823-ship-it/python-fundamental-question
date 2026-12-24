@@ -438,3 +438,11 @@ students = {
 
 for key, value in students.items():
     print(key, value)
+
+
+
+
+    # Q1. Write a lambda function to find the cube of a number.
+cube = lambda x: x * x * x
+
+print(cube(3))

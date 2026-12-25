@@ -521,9 +521,20 @@ result = [name.upper() for name in names]
 print(result)
 
 
+Part 3: High Level
 
 Question 7: Replace even numbers with "Even" and odd numbers with "Odd".
 
 numbers = [1, 2, 3, 4, 5, 6]
 result = ["Even" if x % 2 == 0 else "Odd" for x in numbers]
 print(result)
+
+
+
+Part 3: High Level
+Question 8: Find common elements between two lists.
+
+list1 = [1, 2, 3, 4, 5, 6]
+list2 = [4, 5, 6, 7, 8, 9]
+common = [x for x in list1 if x in list2]
+print(common)

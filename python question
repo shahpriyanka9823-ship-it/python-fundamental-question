@@ -501,3 +501,14 @@ print(squares)
 Question 3: Find all even numbers.
 even = [x for x in range(1, 21) if x % 2 == 0]
 print(even)
+
+
+Part 2: Intermediate Level
+Question 4: Separate odd and even numbers.
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+even = [x for x in numbers if x % 2 == 0]
+odd = [x for x in numbers if x % 2 != 0]
+
+print("Even:", even)
+print("Odd:", odd)

@@ -840,3 +840,152 @@ print("\n--- STUDENT REPORT ---")
 
 for item in report:
     print(item)
+
+
+
+
+Intermediate Python Project:
+
+1. Project objective
+Create a Python program that analyzes employee information and generates useful reports.
+
+The system will:
+1. Store employee names, departments and salaries.
+2. Find employees earning above NPR 50,000.
+3. Find employees earning below NPR 30,000.
+4. Calculate annual salaries.
+5. Calculate salary increments.
+6. Categorize employees based on salary.
+7. Sort employees by salary.
+8. Calculate average salary by department.
+9. Generate an employee report.
+
+
+
+# Employee Salary Analysis System
+
+employees = [
+    {"name": "Ram", "department": "IT", "salary": 60000},
+    {"name": "Sita", "department": "HR", "salary": 35000},
+    {"name": "Hari", "department": "IT", "salary": 80000},
+    {"name": "Gita", "department": "Finance", "salary": 45000},
+    {"name": "Shyam", "department": "HR", "salary": 25000},
+    {"name": "Anita", "department": "IT", "salary": 70000},
+    {"name": "Prakash", "department": "Finance", "salary": 55000}
+]
+
+# 1. Display all employee names
+
+names = [emp["name"] for emp in employees]
+
+print("Employee Names:", names)
+
+
+# 2. Employees earning above 50000
+
+high_salary = [
+    emp["name"]
+    for emp in employees
+    if emp["salary"] > 50000
+]
+
+print("\nHigh Salary Employees:", high_salary)
+
+
+# 3. Employees earning below 30000
+
+low_salary = [
+    emp["name"]
+    for emp in employees
+    if emp["salary"] < 30000
+]
+
+print("Low Salary Employees:", low_salary)
+
+
+# 4. Calculate annual salary
+
+annual_salary = [
+    {"name": emp["name"], "annual_salary": emp["salary"] * 12}
+    for emp in employees
+]
+
+print("\nAnnual Salaries:", annual_salary)
+
+
+# 5. Calculate 10% salary increment
+
+updated_salary = [
+    {
+        "name": emp["name"],
+        "new_salary": emp["salary"] * 1.10
+    }
+    for emp in employees
+]
+
+print("\nUpdated Salaries:", updated_salary)
+
+
+# 6. Categorize employees based on salary
+
+salary_category = [
+    {
+        "name": emp["name"],
+        "category": (
+            "High Salary" if emp["salary"] >= 60000
+            else "Medium Salary" if emp["salary"] >= 40000
+            else "Low Salary"
+        )
+    }
+    for emp in employees
+]
+
+print("\nSalary Categories:", salary_category)
+
+
+# 7. Sort employees by salary (highest first)
+
+sorted_employees = sorted(
+    employees,
+    key=lambda emp: emp["salary"],
+    reverse=True
+)
+
+print("\nEmployees Sorted by Salary:")
+
+for emp in sorted_employees:
+    print(emp["name"], emp["salary"])
+
+
+# 8. Calculate average salary
+
+average_salary = sum(
+    emp["salary"] for emp in employees
+) / len(employees)
+
+print("\nAverage Salary:", average_salary)
+
+
+# 9. Find IT department employees
+
+it_employees = [
+    emp["name"]
+    for emp in employees
+    if emp["department"] == "IT"
+]
+
+print("\nIT Department Employees:", it_employees)
+
+
+# 10. Generate employee report
+
+report = [
+    f"{emp['name']} | {emp['department']} | "
+    f"NPR {emp['salary']:,}"
+    for emp in employees
+]
+
+print("\n--- EMPLOYEE REPORT ---")
+
+for item in report:
+    print(item)

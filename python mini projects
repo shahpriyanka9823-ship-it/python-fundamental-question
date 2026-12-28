@@ -745,3 +745,98 @@ for i in user.keys():
         print("present")
     else:
         print("not present")    
+
+
+
+
+1. What will this project do?
+
+1. Store student names and marks.
+2. Find students who passed.
+3. Find students who failed.
+4. Calculate grades.
+5. Find students scoring above 80.
+6. Calculate the average marks.
+7. Display the final student report.
+
+
+
+# Student Marks Management System
+
+students = [
+    {"name": "Ram", "marks": 85},
+    {"name": "Sita", "marks": 92},
+    {"name": "Hari", "marks": 35},
+    {"name": "Gita", "marks": 68},
+    {"name": "Shyam", "marks": 45},
+    {"name": "Anita", "marks": 78},
+    {"name": "Prakash", "marks": 95}
+]
+
+# 1. Display all student names
+names = [student["name"] for student in students]
+
+print("All Students:", names)
+
+
+# 2. Find passed students (marks >= 40)
+passed = [
+    student["name"]
+    for student in students
+    if student["marks"] >= 40
+]
+
+print("\nPassed Students:", passed)
+
+
+# 3. Find failed students (marks < 40)
+failed = [
+    student["name"]
+    for student in students
+    if student["marks"] < 40
+]
+
+print("Failed Students:", failed)
+
+
+# 4. Find students scoring above 80
+top_students = [
+    student["name"]
+    for student in students
+    if student["marks"] > 80
+]
+
+print("Top Students:", top_students)
+
+
+# 5. Calculate grades
+grades = [
+    "A+" if s["marks"] >= 90
+    else "A" if s["marks"] >= 80
+    else "B" if s["marks"] >= 70
+    else "C" if s["marks"] >= 60
+    else "D" if s["marks"] >= 40
+    else "F"
+    for s in students
+]
+
+print("Student Grades:", grades)
+
+
+# 6. Calculate average marks
+average = sum([s["marks"] for s in students]) / len(students)
+
+print("Average Marks:", average)
+
+
+# 7. Display complete student report
+report = [
+    f"{s['name']} - {s['marks']} marks - "
+    f"{'Pass' if s['marks'] >= 40 else 'Fail'}"
+    for s in students
+]
+
+print("\n--- STUDENT REPORT ---")
+
+for item in report:
+    print(item)

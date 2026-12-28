@@ -1053,3 +1053,256 @@ def calculator():
 
 
 calculator()
+
+
+
+
+
+
+
+Project 2: Student Marks Management System
+Requirements
+1. Add student names and marks.
+2. Marks must be between 0 and 100.
+3. Reject empty student names.
+4. Display all student records.
+5. Calculate average marks.
+6. Find the highest-scoring student.
+7. Handle invalid marks and input errors.
+
+
+
+
+students = []
+
+
+# 1. Calculate grade
+def calculate_grade(marks):
+
+    if marks >= 80:
+        return "A"
+
+    elif marks >= 60:
+        return "B"
+
+    elif marks >= 40:
+        return "C"
+
+    else:
+        return "Fail"
+
+
+# 2. Add student
+def add_student():
+
+    try:
+        name = input("Enter student name: ").strip()
+
+        if not name:
+            raise ValueError("Student name cannot be empty.")
+
+        # Prevent duplicate names
+        if any(s["name"].lower() == name.lower() for s in students):
+            raise ValueError("Student already exists.")
+
+        marks = float(input("Enter student marks: "))
+
+        if marks < 0 or marks > 100:
+            raise ValueError("Marks must be between 0 and 100.")
+
+    except ValueError as e:
+        print("Error:", e)
+
+    else:
+        students.append({
+            "name": name,
+            "marks": marks,
+            "grade": calculate_grade(marks)
+        })
+
+        print("Student added successfully!")
+
+    finally:
+        print("Add student operation completed.")
+
+
+# 3. Display all students
+def display_students():
+
+    if not students:
+        print("No student records available.")
+        return
+
+    print("\n===== STUDENT RECORDS =====")
+
+    for student in students:
+        print(
+            "Name:", student["name"],
+            "| Marks:", student["marks"],
+            "| Grade:", student["grade"]
+        )
+
+
+# 4. Search student
+def search_student():
+
+    try:
+        name = input("Enter student name: ").strip()
+
+        if not name:
+            raise ValueError("Name cannot be empty.")
+
+        result = [
+            s for s in students
+            if s["name"].lower() == name.lower()
+        ]
+
+        if not result:
+            raise LookupError("Student not found.")
+
+    except (ValueError, LookupError) as e:
+        print("Error:", e)
+
+    else:
+        for student in result:
+            print(student)
+
+
+# 5. Calculate average marks
+def calculate_average():
+
+    try:
+        if not students:
+            raise ValueError("No student records available.")
+
+        average = sum(
+            s["marks"] for s in students
+        ) / len(students)
+
+    except ValueError as e:
+        print("Error:", e)
+
+    else:
+        print("Average marks:", round(average, 2))
+
+
+# 6. Find highest marks
+def highest_marks():
+
+    try:
+        if not students:
+            raise ValueError("No student records available.")
+
+        highest = max(
+            students,
+            key=lambda s: s["marks"]
+        )
+
+    except ValueError as e:
+        print("Error:", e)
+
+    else:
+        print("Highest scoring student:", highest["name"])
+        print("Marks:", highest["marks"])
+
+
+# 7. Display passed students
+def passed_students():
+
+    passed = [
+        s for s in students
+        if s["marks"] >= 40
+    ]
+
+    if not passed:
+        print("No passed students.")
+
+    else:
+        for student in passed:
+            print(student["name"], student["marks"])
+
+
+# 8. Display failed students
+def failed_students():
+
+    failed = [
+        s for s in students
+        if s["marks"] < 40
+    ]
+
+    if not failed:
+        print("No failed students.")
+
+    else:
+        for student in failed:
+            print(student["name"], student["marks"])
+
+
+# 9. Generate grade report
+def grade_report():
+
+    if not students:
+        print("No student records available.")
+        return
+
+    print("\n===== GRADE REPORT =====")
+
+    for student in students:
+        print(
+            f"{student['name']} - "
+            f"{student['marks']} - "
+            f"{student['grade']}"
+        )
+
+
+# 10. Main menu
+while True:
+
+    print("\n===== STUDENT MANAGEMENT SYSTEM =====")
+
+    print("1. Add Student")
+    print("2. Display Students")
+    print("3. Search Student")
+    print("4. Calculate Average")
+    print("5. Highest Marks")
+    print("6. Passed Students")
+    print("7. Failed Students")
+    print("8. Grade Report")
+    print("9. Exit")
+
+    try:
+        choice = int(input("Enter your choice: "))
+
+        if choice == 1:
+            add_student()
+
+        elif choice == 2:
+            display_students()
+
+        elif choice == 3:
+            search_student()
+
+        elif choice == 4:
+            calculate_average()
+
+        elif choice == 5:
+            highest_marks()
+
+        elif choice == 6:
+            passed_students()
+
+        elif choice == 7:
+            failed_students()
+
+        elif choice == 8:
+            grade_report()
+
+        elif choice == 9:
+            print("Thank you for using the system!")
+            break
+
+        else:
+            print("Please select a valid option.")
+
+    except ValueError:
+        print("Invalid input! Enter a number from 1 to 9.")

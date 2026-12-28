@@ -874,11 +874,15 @@ employees = [
     {"name": "Prakash", "department": "Finance", "salary": 55000}
 ]
 
+
+
 # 1. Display all employee names
 
 names = [emp["name"] for emp in employees]
 
 print("Employee Names:", names)
+
+
 
 
 # 2. Employees earning above 50000
@@ -892,6 +896,8 @@ high_salary = [
 print("\nHigh Salary Employees:", high_salary)
 
 
+
+
 # 3. Employees earning below 30000
 
 low_salary = [
@@ -903,6 +909,8 @@ low_salary = [
 print("Low Salary Employees:", low_salary)
 
 
+
+
 # 4. Calculate annual salary
 
 annual_salary = [
@@ -911,6 +919,8 @@ annual_salary = [
 ]
 
 print("\nAnnual Salaries:", annual_salary)
+
+
 
 
 # 5. Calculate 10% salary increment
@@ -924,6 +934,8 @@ updated_salary = [
 ]
 
 print("\nUpdated Salaries:", updated_salary)
+
+
 
 
 # 6. Categorize employees based on salary
@@ -943,6 +955,8 @@ salary_category = [
 print("\nSalary Categories:", salary_category)
 
 
+
+
 # 7. Sort employees by salary (highest first)
 
 sorted_employees = sorted(
@@ -957,6 +971,8 @@ for emp in sorted_employees:
     print(emp["name"], emp["salary"])
 
 
+
+
 # 8. Calculate average salary
 
 average_salary = sum(
@@ -964,6 +980,8 @@ average_salary = sum(
 ) / len(employees)
 
 print("\nAverage Salary:", average_salary)
+
+
 
 
 # 9. Find IT department employees
@@ -975,6 +993,8 @@ it_employees = [
 ]
 
 print("\nIT Department Employees:", it_employees)
+
+
 
 
 # 10. Generate employee report

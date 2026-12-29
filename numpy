@@ -1,3 +1,14 @@
+# One-dimensional array
+
+import numpy as np
+numbers = np.array([10, 20, 30, 40, 50])
+print(numbers)
+
+
+
+
+
+
 
 # 1.Student Marks Analysis System Using NumPy
 

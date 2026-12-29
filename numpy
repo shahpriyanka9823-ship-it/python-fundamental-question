@@ -15,6 +15,17 @@ print(numbers)
 
 
 
+# Using NumPy Functions
+import numpy as np
+a = np.array([10, 20, 30, 40, 50])
+print("Array:", a)
+print("Maximum:", np.max(a))
+print("Minimum:", np.min(a))
+print("Average:", np.mean(a))
+print("Sum:", np.sum(a))
+
+
+
 
 # 1.Student Marks Analysis System Using NumPy
 

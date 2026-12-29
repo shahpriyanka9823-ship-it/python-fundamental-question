@@ -129,3 +129,156 @@ while True:
 
 
 Project 2: Sales Data Analysis System Using NumPy
+
+
+import numpy as np
+
+# Product names
+products = np.array([
+    "Laptop",
+    "Mobile",
+    "Headphones",
+    "Keyboard",
+    "Mouse"
+])
+
+# Daily sales for 7 days
+# Each row represents one product
+sales = np.array([
+    [50000, 45000, 55000, 60000, 48000, 52000, 58000],
+    [30000, 35000, 32000, 40000, 38000, 42000, 45000],
+    [5000, 6000, 4500, 7000, 6500, 8000, 7500],
+    [3000, 3500, 4000, 3200, 4500, 5000, 4800],
+    [1500, 2000, 1800, 2500, 2200, 3000, 2800]
+])
+
+days = np.array([
+    "Monday", "Tuesday", "Wednesday",
+    "Thursday", "Friday", "Saturday", "Sunday"
+])
+
+# Calculate total sales of each product
+product_total = np.sum(sales, axis=1)
+
+# Calculate daily total sales
+daily_total = np.sum(sales, axis=0)
+
+# Calculate average daily sales
+average_sales = np.mean(daily_total)
+
+# Main menu
+while True:
+
+    print("\n================================")
+    print("       SALES ANALYSIS SYSTEM")
+    print("================================")
+
+    print("1. Display All Sales Records")
+    print("2. Calculate Total Sales")
+    print("3. Calculate Average Daily Sales")
+    print("4. Find Highest Sales Day")
+    print("5. Find Lowest Sales Day")
+    print("6. Display Product-Wise Sales")
+    print("7. Find Best-Selling Product")
+    print("8. Display Overall Sales Report")
+    print("9. Exit")
+
+    choice = input("\nEnter your choice: ")
+
+    # Option 1
+    if choice == "1":
+
+        print("\nAll Sales Records")
+
+        print("Product", end="\t")
+
+        for day in days:
+            print(day, end="\t")
+
+        print()
+
+        for i in range(len(products)):
+
+            print(products[i], end="\t")
+
+            for j in range(len(days)):
+                print(sales[i][j], end="\t")
+
+            print()
+
+    # Option 2
+    elif choice == "2":
+
+        print("\nTotal Sales")
+
+        for i in range(len(products)):
+            print(products[i], ":", product_total[i])
+
+        print("Grand Total:", np.sum(sales))
+
+    # Option 3
+    elif choice == "3":
+
+        print("\nAverage Daily Sales:", round(average_sales, 2))
+
+    # Option 4
+    elif choice == "4":
+
+        highest = np.argmax(daily_total)
+
+        print("\nHighest Sales Day:", days[highest])
+        print("Sales Amount:", daily_total[highest])
+
+    # Option 5
+    elif choice == "5":
+
+        lowest = np.argmin(daily_total)
+
+        print("\nLowest Sales Day:", days[lowest])
+        print("Sales Amount:", daily_total[lowest])
+
+    # Option 6
+    elif choice == "6":
+
+        print("\nProduct-Wise Sales")
+
+        for i in range(len(products)):
+            print(products[i], ":", product_total[i])
+
+    # Option 7
+    elif choice == "7":
+
+        best = np.argmax(product_total)
+
+        print("\nBest-Selling Product:", products[best])
+        print("Total Sales:", product_total[best])
+
+    # Option 8
+    elif choice == "8":
+
+        print("\n========== OVERALL SALES REPORT ==========")
+
+        print("Total Revenue:", np.sum(sales))
+        print("Average Daily Sales:", round(average_sales, 2))
+
+        print("Highest Sales:", np.max(daily_total))
+        print("Lowest Sales:", np.min(daily_total))
+
+        best = np.argmax(product_total)
+
+        print("Best-Selling Product:", products[best])
+
+        print("\nDaily Sales Summary:")
+
+        for i in range(len(days)):
+            print(days[i], ":", daily_total[i])
+
+    # Option 9
+    elif choice == "9":
+
+        print("\nThank you for using Sales Analysis System!")
+        break
+
+    else:
+
+        print("\nInvalid choice! Please enter 1 to 9.")

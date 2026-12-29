@@ -125,3 +125,7 @@ while True:
     else:
 
         print("\nInvalid choice! Please try again.")
+
+
+
+Project 2: Sales Data Analysis System Using NumPy

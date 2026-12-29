@@ -128,7 +128,112 @@ while True:
 
 
 
-Project 2: Sales Data Analysis System Using NumPy
+
+# 2.Sales Data Analysis System Using NumPy
+
+## Project Description
+
+This project is a Sales Data Analysis System developed using Python and NumPy.
+
+It helps analyse product sales, calculate total revenue, identify the highest and lowest sales days, and find the best-selling products.
+
+## Objectives
+
+- Learn NumPy arrays.
+- Analyse daily sales data.
+- Calculate total and average sales.
+- Identify the best-selling product.
+- Generate an overall sales report.
+
+## Project Features
+
+**1. Display All Sales Records**
+
+Displays all product sales for seven days.
+
+**2. Calculate Total Sales**
+
+Calculates the total sales of each product and overall revenue.
+
+**3. Calculate Average Daily Sales**
+
+Finds the average sales per day.
+
+**4. Find Highest Sales Day**
+
+Identifies the day with the highest sales.
+
+**5. Find Lowest Sales Day**
+
+Identifies the day with the lowest sales.
+
+**6. Display Product-Wise Sales**
+
+Displays total sales of each product.
+
+**7. Find Best-Selling Product**
+
+Identifies the product generating the highest revenue.
+
+**8. Display Overall Sales Report**
+
+Displays the complete sales analysis.
+
+## Technologies Used
+
+- Python
+- NumPy
+- VS Code
+
+## Installation
+
+Install NumPy using:
+
+```bash
+pip install numpy
+```
+
+## How to Run the Project
+
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run the following command:
+
+```bash
+python sales_analysis.py
+```
+
+## Project Structure
+
+```text
+Sales-Data-Analysis-Using-NumPy/
+│
+├── sales_analysis.py
+└── README.md
+```
+
+## Expected Results
+
+- Total Revenue: Rs. 773,300
+- Average Daily Sales: Rs. 110,471.43
+- Highest Sales Day: Sunday
+- Best-Selling Product: Laptop
+
+## Learning Outcomes
+
+After completing this project, I learned:
+
+- NumPy array creation.
+- Array indexing and operations.
+- Mathematical calculations using NumPy.
+- Data analysis using Python.
+- Using loops and conditional statements.
+
+## Author
+
+Created as a Python for Data Analysis learning project.
+
 
 
 import numpy as np

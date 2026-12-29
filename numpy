@@ -1,4 +1,137 @@
-#Project 1: Student Marks Analysis System Using NumPy
+
+# 1.Student Marks Analysis System Using NumPy
+
+## Project Description
+
+This project is a Student Marks Analysis System developed using Python and NumPy.
+
+It helps manage and analyse student academic performance by calculating total marks, average marks, highest marks, lowest marks, and identifying passed and failed students.
+
+## Objectives
+
+- Learn how to create NumPy arrays.
+- Store student names and marks.
+- Calculate total and average marks.
+- Identify the highest and lowest marks.
+- Analyse student academic performance.
+- Understand NumPy mathematical and statistical functions.
+
+## Project Features
+
+**1. Display Student Records**
+
+Displays student names, subject-wise marks, total marks, and average marks.
+
+**2. Calculate Total Marks**
+
+Calculates the total marks obtained by each student in five subjects.
+
+**3. Calculate Average Marks**
+
+Calculates the average marks of each student.
+
+**4. Find Highest Marks**
+
+Identifies the highest individual mark among all students.
+
+**5. Find Lowest Marks**
+
+Identifies the lowest individual mark among all students.
+
+**6. Display Passed Students**
+
+Displays students whose average marks are 40 or above.
+
+**7. Display Failed Students**
+
+Displays students whose average marks are below 40.
+
+**8. Display Class Performance**
+
+Displays the overall class average, highest average, lowest average, total students, passed students, and failed students.
+
+## Technologies Used
+
+- Python
+- NumPy
+- VS Code
+
+## Installation
+
+Install NumPy using the following command:
+
+```bash
+pip install numpy
+```
+
+## How to Run the Project
+
+**Step 1:** Download or clone this repository.
+
+**Step 2:** Open the project folder in VS Code.
+
+**Step 3:** Open the terminal.
+
+**Step 4:** Run the following command:
+
+```bash
+python student_marks_analysis.py
+```
+
+**Step 5:** Select an option from the menu to analyse student marks.
+
+## Sample Student Records
+
+| Student | Total Marks | Average |
+|---|---:|---:|
+| Ram | 400 | 80 |
+| Sita | 350 | 70 |
+| Hari | 250 | 50 |
+| Gita | 450 | 90 |
+| Shyam | 175 | 35 |
+
+## Expected Results
+
+- Total Students: 5
+- Passed Students: 4
+- Failed Students: 1
+- Highest Average: 90
+- Lowest Average: 35
+- Class Average: 65
+
+## NumPy Functions Used
+
+- `np.array()` - Creates NumPy arrays.
+- `np.sum()` - Calculates total marks.
+- `np.mean()` - Calculates average marks.
+- `np.max()` - Finds the maximum value.
+- `np.min()` - Finds the minimum value.
+
+## Learning Outcomes
+
+After completing this project, I learned:
+
+- Creating and managing NumPy arrays.
+- Working with one-dimensional and two-dimensional arrays.
+- Performing mathematical calculations using NumPy.
+- Using array indexing and slicing.
+- Applying conditional statements and loops.
+- Analysing student performance using numerical data.
+
+## Project Structure
+
+```text
+Student-Marks-Analysis-Using-NumPy/
+│
+├── student_marks_analysis.py
+│
+└── README.md
+```
+
+## Author
+
+Created as a Python for Data Analysis learning project.
+
 
 import numpy as np
 

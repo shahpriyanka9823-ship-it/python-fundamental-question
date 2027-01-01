@@ -754,3 +754,19 @@ Through this practice, I learned how to create NumPy arrays, generate numerical 
 
 
         
+
+Program 1: NumPy Array Creation and Basic Operations
+import numpy as np
+
+# Creating an array
+numbers = np.array([10, 20, 30, 40, 50])
+
+print("Original Array:", numbers)
+
+# Creating an array of zeros
+zeros = np.zeros(5)
+print("Zeros Array:", zeros)
+
+# Creating an array of ones
+ones = np.ones(5)
+print("Ones Array:", ones)

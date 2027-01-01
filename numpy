@@ -569,3 +569,167 @@ while True:
     else:
 
         print("\nInvalid choice! Please enter 1 to 9.")
+
+
+
+
+
+#  NumPy Arrays – Important NumPy Functions
+
+## 📌 Introduction
+
+NumPy (Numerical Python) is a Python library used for numerical computing and data analysis. It provides powerful array objects and functions to perform mathematical operations efficiently.
+
+In this project, I practiced 10 important NumPy array functions with Python examples.
+
+## 🛠️ Installation
+
+Install NumPy using pip:
+
+```bash
+pip install numpy
+```
+
+Import NumPy:
+
+```python
+import numpy as np
+```
+
+## 📚 Topics Covered
+
+### 1. `np.array()`
+Creates a NumPy array from a Python list.
+
+### 2. `np.zeros()`
+Creates an array filled with zeros.
+
+### 3. `np.ones()`
+Creates an array filled with ones.
+
+### 4. `np.arange()`
+Generates a sequence of numbers within a specified range.
+
+### 5. `np.linspace()`
+Generates evenly spaced numbers between two values.
+
+### 6. `np.reshape()`
+Changes the shape of an array without changing its elements.
+
+### 7. `np.max()`
+Finds the maximum value in an array.
+
+### 8. `np.min()`
+Finds the minimum value in an array.
+
+### 9. `np.sum()`
+Calculates the sum of all array elements.
+
+### 10. `np.mean()`
+Calculates the average of array elements.
+
+## 💻 Example Programs
+
+**1. Creating a NumPy Array**
+
+```python
+import numpy as np
+
+arr = np.array([10, 20, 30, 40, 50])
+print(arr)
+```
+
+**2. Creating an Array of Zeros**
+
+```python
+arr = np.zeros(5)
+print(arr)
+```
+
+**3. Creating an Array of Ones**
+
+```python
+arr = np.ones(5)
+print(arr)
+```
+
+**4. Generating a Sequence Using arange()**
+
+```python
+arr = np.arange(1, 11)
+print(arr)
+```
+
+**5. Generating Evenly Spaced Numbers**
+
+```python
+arr = np.linspace(1, 10, 5)
+print(arr)
+```
+
+**6. Reshaping an Array**
+
+```python
+arr = np.array([1, 2, 3, 4, 5, 6])
+new_arr = arr.reshape(2, 3)
+
+print(new_arr)
+```
+
+**7. Finding Maximum Value**
+
+```python
+arr = np.array([10, 20, 50, 30, 40])
+print(np.max(arr))
+```
+
+**8. Finding Minimum Value**
+
+```python
+arr = np.array([10, 20, 50, 30, 40])
+print(np.min(arr))
+```
+
+**9. Calculating Sum**
+
+```python
+arr = np.array([10, 20, 30, 40, 50])
+print(np.sum(arr))
+```
+
+**10. Calculating Average**
+
+```python
+arr = np.array([10, 20, 30, 40, 50])
+print(np.mean(arr))
+```
+
+## 📂 Project Structure
+
+```text
+NumPy-Arrays/
+│
+├── numpy_array.py
+└── README.md
+```
+
+## 🎯 Learning Objectives
+
+- Understand NumPy arrays.
+- Learn how to create 1D and 2D arrays.
+- Practice important NumPy functions.
+- Perform mathematical operations on arrays.
+- Understand array reshaping and numerical analysis.
+
+## 🚀 What I Learned
+
+Through this practice, I learned how to create NumPy arrays, generate numerical sequences, reshape arrays, and perform basic mathematical operations using NumPy.
+
+## 🧑‍💻 Technologies Used
+
+- Python
+- NumPy
+- VS Code
+
+
+        

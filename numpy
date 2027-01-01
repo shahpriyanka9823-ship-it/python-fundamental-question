@@ -821,3 +821,26 @@ one_matrix = np.ones((2, 2))
 
 print("\nOne Matrix:")
 print(one_matrix)
+
+
+
+
+Program 4: Student Marks Analyzer
+import numpy as np
+
+# Student marks
+marks = np.array([75, 85, 90, 65, 80, 95, 70, 88])
+
+# Calculate results
+highest = np.max(marks)
+lowest = np.min(marks)
+total = np.sum(marks)
+average = np.mean(marks)
+
+# Display results
+print("Student Marks:", marks)
+
+print("Highest Marks:", highest)
+print("Lowest Marks:", lowest)
+print("Total Marks:", total)
+print("Average Marks:", average)

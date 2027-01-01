@@ -791,3 +791,8 @@ print("Even Numbers:", even)
 values = np.linspace(1, 100, 5)
 
 print("Evenly Spaced Numbers:", values)
+
+
+
+
+Program 3: Array Reshaping and Matrix Creation

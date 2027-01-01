@@ -714,19 +714,18 @@ NumPy-Arrays/
 ```
 
 ## 🎯 Learning Objectives
-
 - Understand NumPy arrays.
 - Learn how to create 1D and 2D arrays.
 - Practice important NumPy functions.
 - Perform mathematical operations on arrays.
 - Understand array reshaping and numerical analysis.
 
-## 🚀 What I Learned
 
+## 🚀 What I Learned
 Through this practice, I learned how to create NumPy arrays, generate numerical sequences, reshape arrays, and perform basic mathematical operations using NumPy.
 
-## 🧑‍💻 Technologies Used
 
+## 🧑‍💻 Technologies Used
 - Python
 - NumPy
 - VS Code

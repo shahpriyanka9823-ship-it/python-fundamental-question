@@ -628,6 +628,8 @@ Calculates the sum of all array elements.
 ### 10. `np.mean()`
 Calculates the average of array elements.
 
+
+
 ## 💻 Example Programs
 
 **1. Creating a NumPy Array**
@@ -639,12 +641,16 @@ arr = np.array([10, 20, 30, 40, 50])
 print(arr)
 ```
 
+
+
 **2. Creating an Array of Zeros**
 
 ```python
 arr = np.zeros(5)
 print(arr)
 ```
+
+
 
 **3. Creating an Array of Ones**
 
@@ -653,6 +659,8 @@ arr = np.ones(5)
 print(arr)
 ```
 
+
+
 **4. Generating a Sequence Using arange()**
 
 ```python
@@ -660,12 +668,16 @@ arr = np.arange(1, 11)
 print(arr)
 ```
 
+
+
 **5. Generating Evenly Spaced Numbers**
 
 ```python
 arr = np.linspace(1, 10, 5)
 print(arr)
 ```
+
+
 
 **6. Reshaping an Array**
 
@@ -676,12 +688,18 @@ new_arr = arr.reshape(2, 3)
 print(new_arr)
 ```
 
+
+
+
 **7. Finding Maximum Value**
 
 ```python
 arr = np.array([10, 20, 50, 30, 40])
 print(np.max(arr))
 ```
+
+
+
 
 **8. Finding Minimum Value**
 
@@ -690,12 +708,16 @@ arr = np.array([10, 20, 50, 30, 40])
 print(np.min(arr))
 ```
 
+
+
 **9. Calculating Sum**
 
 ```python
 arr = np.array([10, 20, 30, 40, 50])
 print(np.sum(arr))
 ```
+
+
 
 **10. Calculating Average**
 

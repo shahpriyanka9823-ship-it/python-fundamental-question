@@ -770,3 +770,24 @@ print("Zeros Array:", zeros)
 # Creating an array of ones
 ones = np.ones(5)
 print("Ones Array:", ones)
+
+
+
+
+Program 2: Number Sequence Generator
+import numpy as np
+
+# Generate numbers from 1 to 20
+numbers = np.arange(1, 21)
+
+print("Number Sequence:", numbers)
+
+# Generate even numbers
+even = np.arange(2, 21, 2)
+
+print("Even Numbers:", even)
+
+# Generate 5 evenly spaced numbers
+values = np.linspace(1, 100, 5)
+
+print("Evenly Spaced Numbers:", values)

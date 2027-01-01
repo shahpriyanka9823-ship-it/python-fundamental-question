@@ -844,3 +844,43 @@ print("Highest Marks:", highest)
 print("Lowest Marks:", lowest)
 print("Total Marks:", total)
 print("Average Marks:", average)
+
+
+
+
+
+Program 5: Sales Data Analysis System
+import numpy as np
+
+# Create weekly sales data
+sales = np.array([1200, 1500, 1800, 1000, 2000, 2500, 2200])
+
+print("Weekly Sales:", sales)
+
+# Create zero and one arrays
+print("\nZero Array:", np.zeros(7))
+print("One Array:", np.ones(7))
+
+# Generate number sequence
+days = np.arange(1, 8)
+
+print("\nDays:", days)
+
+# Generate evenly spaced values
+targets = np.linspace(1000, 3000, 5)
+
+print("Sales Targets:", targets)
+
+# Reshape sales into a 2D array
+matrix = sales.reshape(1, 7)
+
+print("\nSales Matrix:")
+print(matrix)
+
+# Analyze sales
+print("\nSales Analysis")
+
+print("Highest Sales:", np.max(sales))
+print("Lowest Sales:", np.min(sales))
+print("Total Sales:", np.sum(sales))
+print("Average Sales:", np.mean(sales))

@@ -796,3 +796,28 @@ print("Evenly Spaced Numbers:", values)
 
 
 Program 3: Array Reshaping and Matrix Creation
+import numpy as np
+
+# Create a 1D array
+arr = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9])
+
+print("Original Array:")
+print(arr)
+
+# Convert 1D array into 2D array
+matrix = arr.reshape(3, 3)
+
+print("\nReshaped 3x3 Matrix:")
+print(matrix)
+
+# Create a zero matrix
+zero_matrix = np.zeros((2, 2))
+
+print("\nZero Matrix:")
+print(zero_matrix)
+
+# Create a one matrix
+one_matrix = np.ones((2, 2))
+
+print("\nOne Matrix:")
+print(one_matrix)
